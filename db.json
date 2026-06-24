@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "id": "1"
+    },
+    {
+      "name": "Bikram",
+      "email": "bikram12323@gmail.com",
+      "id": "1FWGdqD2SpA"
+    },
+    {
+      "name": "Rahul",
+      "email": "rahul123@gmail.com",
+      "id": "lY6KifkuXRg"
+    },
+    {
+      "name": "Vineet ",
+      "email": "vineet543@gmail.com",
+      "id": "BJT22yVk-LU"
+    },
+    {
+      "name": "Vishal",
+      "email": "vishu555@gmail.com",
+      "id": "FPjJvO8k_tA"
+    }
+  ],
+  "products": [
+    {
+      "name": "iPhone15",
+      "price": 999,
+      "category": "Mobile",
+      "image": "https://www.ventaconcretada.com/wp-content/uploads/2024/11/iphone-15-amarillo-.jpg",
+      "id": "1"
+    },
+    {
+      "name": "iPhone17",
+      "price": 1500,
+      "category": "Mobile",
+      "image": "https://www.mobiledokan.com/media/apple-iphone-17-teal-official-image.webp",
+      "id": "Pbjel8DSORU"
+    },
+    {
+      "name": "Apple AirPods Max 2 ",
+      "price": 549,
+      "category": "Accessories",
+      "image": "https://beebom.com/wp-content/uploads/2024/07/AirPods-Max-2.jpg",
+      "id": "tHCVqAMp6MA"
+    },
+    {
+      "name": "Nothing Phone 3",
+      "price": 1250,
+      "category": "Mobile",
+      "image": "https://www.droid-life.com/wp-content/uploads/2025/07/Nothing-Phone-3-Official-1-1920x1389.jpg",
+      "id": "FsQOJbXIIF8"
+    }
+  ],
+  "orders": [
+    {
+      "customer": "John Doe",
+      "product": "iPhone15",
+      "amount": 999,
+      "status": "Pending",
+      "id": "1"
+    },
+    {
+      "customer": "Bikram",
+      "product": "iphone17",
+      "amount": 1500,
+      "status": "Pending",
+      "id": "LybPaFM5nc4"
+    },
+    {
+      "customer": "Vineet ",
+      "product": "Apple Airpod Max 2",
+      "amount": 549,
+      "status": "Delivered",
+      "id": "7Mx5zZpljlo"
+    },
+    {
+      "customer": "Bikram",
+      "product": "Nothing Phone 3 ",
+      "amount": 1250,
+      "status": "Processing",
+      "id": "y9YdVSysXoo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
